@@ -6,7 +6,7 @@ Uses statistical methods with fallback when Prophet is not available.
 
 import logging
 from datetime import date, timedelta, datetime, timezone
-from typing import List
+from typing import Any, List
 
 try:
     import numpy as np

@@ -760,7 +760,7 @@ if is_mongodb:
 else:
     engine_kwargs = {
         "pool_pre_ping": True,
-        "echo": settings.DEBUG,
+        "echo": False,
     }
     if is_sqlite_db:
         connect_args = {"check_same_thread": False}

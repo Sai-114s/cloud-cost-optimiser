@@ -1,7 +1,7 @@
 """Scheduled Celery tasks for AWS cost ingestion and anomaly detection."""
 
 from datetime import datetime, timedelta, timezone
-from app.celery_worker import celery_app
+from app.celery_app import celery_app
 from app.services.aws_cost_explorer import fetch_aws_cost_and_usage
 from app.ai.anomaly_detector import AnomalyDetector
 from app.database import SessionLocal
