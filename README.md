@@ -9,7 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue.svg)](https://www.typescriptlang.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-CloudWise AI is an enterprise-grade cloud cost optimization, rightsizing, and FinOps platform designed to monitor, analyze, forecast, and optimize multi-cloud infrastructure spending (AWS, GCP, Azure). It combines machine learning models (Isolation Forest) for automated anomaly detection, Google Gemini API for natural-language FinOps assistance, and robust rightsizing engines for compute, database, and storage assets.
+CloudWise AI is an enterprise-grade cloud cost optimization, rightsizing, and FinOps platform designed to monitor, analyze, forecast, and optimize multi-cloud infrastructure spending (AWS). It combines machine learning models (Isolation Forest) for automated anomaly detection, Google Gemini API for natural-language FinOps assistance, and robust rightsizing engines for compute, database, and storage assets.
 
 ---
 
